@@ -1,0 +1,38 @@
+{
+ "dataset": "England VCSE-density benchmark",
+ "description": "Active based-in registered VCSE organisations per 10,000 people in England, counted on the same four-register universe and registered-office basis as RCVDA's Tees Valley State of the Sector figure, as a like-for-like national benchmark.",
+ "generated": "2026-12-23",
+ "author": "Peter Neal (https://orcid.org/0009-0005-8101-5785)",
+ "publisher": "Redcar & Cleveland Voluntary Development Agency (RCVDA)",
+ "licence": "CC BY 4.0 (source register data: Open Government Licence v3.0)",
+ "basis": "Placed-only. Each organisation is placed by its registered-office postcode to ONSPD country (ctry) and local authority (lad). An organisation with no postcode, or a postcode not in ONSPD, is not counted in any geography — the same treatment the FTC pipeline gives an organisation it cannot geocode, so England and Tees Valley exclude unplaceable organisations on the same basis.",
+ "segments": ["Charities", "CICs", "Societies", "CASCs"],
+ "active_definition": "Charities: charity_registration_status = Registered (main charities, linked excluded). CICs: CompanyStatus starts Active. Societies: Society Status starts Registered. CASCs: on HMRC's latest list.",
+ "population_source": "ONS mid-2025 population, England E92000001 = 58,834,812 (Nomis NM_2002_1)",
+ "source_anchors": {
+  "Charities": "Charity Commission (England & Wales) publicextract.charity, 2026-11-25",
+  "CICs": "Companies House BasicCompanyDataAsOneFile, 2026-12-23",
+  "Societies": "FCA Mutuals Public Register SocietyList, 2026-11-26",
+  "CASCs": "HMRC CASC register CLUB-HISTORY (current)",
+  "geography": "ONS Postcode Directory (ONSPD) August 2026"
+ },
+ "england": {
+  "active_by_segment": {"Charities": 159456, "CICs": 41238, "Societies": 8111, "CASCs": 6343},
+  "active_total": 215148,
+  "population_mid2025": 58834812,
+  "density_per_10k": 36.57
+ },
+ "tees_valley_reconciliation": {
+  "note": "Register-derived Tees Valley on the identical rules, against the published FTC State of the Sector figure (2026-12-14), as the like-for-like validation of the method.",
+  "register_derived": {"Charities": 1038, "CICs": 382, "Societies": 102, "CASCs": 51, "total": 1573},
+  "ftc_published": {"Charities": 1042, "CICs": 382, "Societies": 103, "CASCs": 50, "total": 1577},
+  "difference_total": -4,
+  "difference_pct": -0.25
+ },
+ "unplaced": {
+  "note": "Active organisations excluded from the placed counts (no postcode, or postcode not in ONSPD). Reported for transparency; the comparison is unaffected because the same exclusion applies to the Tees Valley figure.",
+  "charities": 4131,
+  "societies": 57,
+  "cascs": 405
+ }
+}

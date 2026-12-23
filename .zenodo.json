@@ -1,0 +1,12 @@
+{
+ "title": "England VCSE-density benchmark",
+ "description": "A like-for-like national benchmark for RCVDA's Tees Valley State of the Sector figure: active based-in registered VCSE organisations (charities, CICs, registered societies, CASCs) per 10,000 people in England, counted on the same four-register universe and registered-office basis as the Tees Valley count, from current national register editions. England: 36.57 per 10,000 (215,148 active organisations, ONS mid-2025 population).",
+ "upload_type": "dataset",
+ "access_right": "open",
+ "license": "CC-BY-4.0",
+ "creators": [
+  {"name": "Neal, Peter", "orcid": "0009-0005-8101-5785", "affiliation": "Redcar & Cleveland Voluntary Development Agency (RCVDA)"}
+ ],
+ "keywords": ["VCSE sector", "voluntary sector", "charities", "community interest companies", "England", "sector size", "State of the Sector", "RCVDA", "open data"],
+ "notes": "Author: Peter Neal (ORCID 0009-0005-8101-5785). Publisher: Redcar & Cleveland Voluntary Development Agency (RCVDA). Underlying register data: Crown copyright / Open Government Licence v3.0."
+}
