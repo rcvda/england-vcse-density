@@ -4,9 +4,12 @@
  "upload_type": "dataset",
  "access_right": "open",
  "license": "CC-BY-4.0",
+ "version": "1.0.0",
+ "language": "eng",
  "creators": [
   {"name": "Neal, Peter", "orcid": "0009-0005-8101-5785", "affiliation": "Redcar & Cleveland Voluntary Development Agency (RCVDA)"}
  ],
+ "communities": [{"identifier": "rcvda"}],
  "keywords": ["VCSE sector", "voluntary sector", "charities", "community interest companies", "England", "sector size", "State of the Sector", "RCVDA", "open data"],
  "notes": "Author: Peter Neal (ORCID 0009-0005-8101-5785). Publisher: Redcar & Cleveland Voluntary Development Agency (RCVDA). Underlying register data: Crown copyright / Open Government Licence v3.0."
 }
